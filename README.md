@@ -27,7 +27,7 @@ Base: `https://marccodinallonch.github.io/dojang-api/api/`
 Cada cop que canviïs `db.json`: `node generar.mjs` → commit → push. La web s'actualitza sola.
 
 ## Dades pendents (usuari)
-- [ ] `tecniques`: omplir `hangul`, `fonetica` i `traduccio` (fetes les 11 de Sogui, **pendents de revisar**). Prioritat: primer les del teu examen. Fer-ho amb l'agent i **revisar-ho tu**, i si pots, amb el teu professor.
+- [ ] `tecniques`: `hangul`, `fonetica` i `traduccio` omplerts a les 84 (criteri Kukkiwon), **pendents de la revisió final**. Prioritat: primer les del teu examen. Fer-ho amb l'agent i **revisar-ho tu**, i si pots, amb el teu professor.
 - [ ] `video` (tècniques i poomsaes): enllaç al vídeo del canal oficial del Kukkiwon a YouTube. Pot portar el segon d'inici (`&t=95`). Si no n'hi ha, es deixa buit.
 - [ ] `cinturons`: afegir els gups del teu club (nom, color, ordre, poomsaes i tècniques que es demanen), amb el mateix format que els dans.
 - [ ] Revisar `vocabulari` i `nombres`.

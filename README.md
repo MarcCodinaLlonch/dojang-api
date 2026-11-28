@@ -5,7 +5,7 @@ API pública de només lectura i sense claus amb el contingut d'examen de taekwo
 > Aquesta carpeta **no va dins del projecte Ionic**. És un repositori públic a part (`dojang-api`) publicat amb GitHub Pages.
 
 ## Recursos
-Base: `https://<usuari>.github.io/dojang-api/api/`
+Base: `https://marccodinallonch.github.io/dojang-api/api/`
 
 | Endpoint | Contingut |
 |---|---|
@@ -22,7 +22,7 @@ Base: `https://<usuari>.github.io/dojang-api/api/`
 1. A GitHub, crea un repositori **públic** `dojang-api` i puja-hi `db.json`, `generar.mjs` i aquest README.
 2. Genera els fitxers: `node generar.mjs` (crea la carpeta `api/`). Puja-la al repositori.
 3. A GitHub: **Settings → Pages → Branch: main / (root) → Save**.
-4. Al cap d'un minut, prova al navegador `https://<usuari>.github.io/dojang-api/api/categories.json`.
+4. Al cap d'un minut, prova al navegador `https://marccodinallonch.github.io/dojang-api/api/categories.json`.
 
 Cada cop que canviïs `db.json`: `node generar.mjs` → commit → push. La web s'actualitza sola.
 

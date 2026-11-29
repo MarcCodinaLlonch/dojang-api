@@ -29,7 +29,7 @@ Cada cop que canviïs `db.json`: `node generar.mjs` → commit → push. La web 
 ## Dades pendents (usuari)
 - [ ] `tecniques`: `hangul`, `fonetica` i `traduccio` omplerts a les 84 (criteri Kukkiwon), **pendents de la revisió final**. Prioritat: primer les del teu examen. Fer-ho amb l'agent i **revisar-ho tu**, i si pots, amb el teu professor.
 - [ ] `video` (tècniques i poomsaes): enllaç al vídeo del canal oficial del Kukkiwon a YouTube. Pot portar el segon d'inici (`&t=95`). Si no n'hi ha, es deixa buit.
-- [ ] `cinturons`: afegir els gups del teu club (nom, color, ordre, poomsaes i tècniques que es demanen), amb el mateix format que els dans.
+- [ ] `cinturons`: afegir els gups del teu club (nom, color, ordre, grau, poomsaes i tècniques que es demanen), amb el mateix format que els dans.
 - [ ] Revisar `vocabulari` i `nombres`.
 
 ## Convencions de les dades

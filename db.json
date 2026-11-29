@@ -965,6 +965,7 @@
       "nom": "1r Dan",
       "tipus": "dan",
       "ordre": 101,
+      "grau": 1,
       "poomsaes": [
         1,
         2,
@@ -1053,6 +1054,7 @@
       "nom": "2n Dan",
       "tipus": "dan",
       "ordre": 102,
+      "grau": 2,
       "poomsaes": [
         1,
         2,

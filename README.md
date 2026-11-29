@@ -27,13 +27,13 @@ Base: `https://marccodinallonch.github.io/dojang-api/api/`
 Cada cop que canviïs `db.json`: `node generar.mjs` → commit → push. La web s'actualitza sola.
 
 ## Dades pendents (usuari)
-- [ ] `tecniques`: `hangul`, `fonetica` i `traduccio` omplerts a les 84 (criteri Kukkiwon), **pendents de la revisió final**. Prioritat: primer les del teu examen. Fer-ho amb l'agent i **revisar-ho tu**, i si pots, amb el teu professor.
+- [ ] `tecniques`: `hangul`, `fonetica` i `traduccio` omplerts a les 93 (criteri Kukkiwon; les 9 del club, 85–93, són un esborrany), **pendents de la revisió final**. Prioritat: primer les del teu examen. Fer-ho amb l'agent i **revisar-ho tu**, i si pots, amb el teu professor.
 - [ ] `video` (tècniques i poomsaes): enllaç al vídeo del canal oficial del Kukkiwon a YouTube. Pot portar el segon d'inici (`&t=95`). Si no n'hi ha, es deixa buit.
-- [ ] `cinturons`: afegir els gups del teu club (nom, color, ordre, grau, poomsaes i tècniques que es demanen), amb el mateix format que els dans.
+- [x] `cinturons`: gups del club (Groc → Vermell, programa acumulatiu), **pendents de revisar amb el professor del club**.
 - [ ] Revisar `vocabulari` i `nombres`.
 
 ## Convencions de les dades
 - `nom`: com l'escriu la RFET (el que et diran a l'examen).
 - `hangul`: com s'escriu en coreà.
 - `fonetica`: romanització oficial coreana, que es mostra entre parèntesis.
-- `grau` (tècniques): Dan a partir del qual es demana. 2n Dan inclou totes les de 1r.
+- `grau` (tècniques): primer cinturó on surt (1 Groc · 2 Taronja · 3 Verd · 4 Blau · 5 Vermell · 6 1r Dan · 7 2n Dan). Les tècniques de cada examen són la llista `tecniques` del cinturó.

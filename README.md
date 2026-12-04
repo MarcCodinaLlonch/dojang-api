@@ -29,7 +29,7 @@ Cada cop que canviïs `db.json`: `node generar.mjs` → commit → push. La web 
 ## Dades pendents (usuari)
 - [ ] `tecniques`: `hangul`, `fonetica` i `traduccio` omplerts a les 93 (criteri Kukkiwon; les 9 del club, 85–93, són un esborrany), **pendents de la revisió final**. Prioritat: primer les del teu examen. Fer-ho amb l'agent i **revisar-ho tu**, i si pots, amb el teu professor.
 - [ ] `video` (tècniques i poomsaes): enllaç al vídeo del canal oficial del Kukkiwon a YouTube. Pot portar el segon d'inici (`&t=95`). Si no n'hi ha, es deixa buit.
-- [x] `imatge` (tècniques): 55 de 93 amb imatge (04/12). Les que falten es poden afegir com s'explica a sota.
+- [x] `imatge` (tècniques): 56 de 93 amb imatge (04/12). Les que falten es poden afegir com s'explica a sota.
 - [x] `cinturons`: gups del club (Groc → Vermell, programa acumulatiu), **pendents de revisar amb el professor del club**.
 - [ ] Revisar `vocabulari` i `nombres`.
 

@@ -52,7 +52,8 @@
       "traduccio": "posició d'atenció",
       "categoria": "sogui",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 2,
@@ -62,7 +63,8 @@
       "traduccio": "posició amb els peus junts",
       "categoria": "sogui",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/moa-sogui.webp"
     },
     {
       "id": 3,
@@ -72,7 +74,8 @@
       "traduccio": "posició amb els peus paral·lels",
       "categoria": "sogui",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 4,
@@ -82,7 +85,8 @@
       "traduccio": "posició curta endavant (de passeig)",
       "categoria": "sogui",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/ap-sogui.webp"
     },
     {
       "id": 5,
@@ -92,7 +96,8 @@
       "traduccio": "posició llarga endavant (genoll del davant flexionat)",
       "categoria": "sogui",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/ap-kubi-sogui.webp"
     },
     {
       "id": 6,
@@ -102,7 +107,8 @@
       "traduccio": "posició enrere (pes a la cama del darrere)",
       "categoria": "sogui",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/tuit-kubi-sogui.webp"
     },
     {
       "id": 7,
@@ -112,7 +118,8 @@
       "traduccio": "posició esquerra",
       "categoria": "sogui",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/uen-sogui.webp"
     },
     {
       "id": 8,
@@ -122,7 +129,8 @@
       "traduccio": "posició dreta",
       "categoria": "sogui",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 9,
@@ -132,7 +140,8 @@
       "traduccio": "posició amb les cames creuades per darrere",
       "categoria": "sogui",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/tuit-koa-sogui.webp"
     },
     {
       "id": 10,
@@ -142,7 +151,8 @@
       "traduccio": "posició del tigre",
       "categoria": "sogui",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/bom-sogui.webp"
     },
     {
       "id": 11,
@@ -152,7 +162,8 @@
       "traduccio": "posició del genet",
       "categoria": "sogui",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/chuchum-sogui.webp"
     },
     {
       "id": 12,
@@ -162,7 +173,8 @@
       "traduccio": "defensa baixa",
       "categoria": "maki",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/are-maki.webp"
     },
     {
       "id": 13,
@@ -172,7 +184,8 @@
       "traduccio": "defensa al nivell mig",
       "categoria": "maki",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/momtong-maki.webp"
     },
     {
       "id": 14,
@@ -182,7 +195,8 @@
       "traduccio": "defensa al nivell mig cap a dins",
       "categoria": "maki",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/momtong-an-maki.webp"
     },
     {
       "id": 15,
@@ -192,7 +206,8 @@
       "traduccio": "defensa alta",
       "categoria": "maki",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/olgul-maki.webp"
     },
     {
       "id": 16,
@@ -202,7 +217,8 @@
       "traduccio": "defensa al nivell mig cap a fora amb el ganivet d'una mà",
       "categoria": "maki",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/jansonnal-momtong-bakat-maki.webp"
     },
     {
       "id": 17,
@@ -212,7 +228,8 @@
       "traduccio": "defensa al nivell mig amb el ganivet de les dues mans",
       "categoria": "maki",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/sonnal-momtong-maki.webp"
     },
     {
       "id": 18,
@@ -222,7 +239,8 @@
       "traduccio": "defensa al nivell mig cap a fora",
       "categoria": "maki",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/momtong-bakat-maki.webp"
     },
     {
       "id": 19,
@@ -232,7 +250,8 @@
       "traduccio": "defensa alta cap a fora",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 20,
@@ -242,7 +261,8 @@
       "traduccio": "defensa baixa doble obrint els braços",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 21,
@@ -252,7 +272,8 @@
       "traduccio": "defensa al nivell mig amb el palmell",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/batagson-momtong-maki.webp"
     },
     {
       "id": 22,
@@ -262,7 +283,8 @@
       "traduccio": "defensa al nivell mig cap a dins amb el palmell",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 23,
@@ -272,7 +294,8 @@
       "traduccio": "defensa baixa amb el ganivet de les dues mans",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/sonnal-are-maki.webp"
     },
     {
       "id": 24,
@@ -282,7 +305,8 @@
       "traduccio": "defensa al nivell mig cap a dins amb el palmell, reforçada",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/goduro-batagson-momtong-an-maki.webp"
     },
     {
       "id": 25,
@@ -292,7 +316,8 @@
       "traduccio": "defensa al nivell mig doble obrint els braços",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/gechio-momtong-maki.webp"
     },
     {
       "id": 26,
@@ -302,7 +327,8 @@
       "traduccio": "defensa baixa amb els punys creuats",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/okgoro-are-maki.webp"
     },
     {
       "id": 27,
@@ -312,7 +338,8 @@
       "traduccio": "defensa lateral al nivell mig amb el ganivet d'una mà",
       "categoria": "maki",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 28,
@@ -322,7 +349,8 @@
       "traduccio": "defensa al nivell mig reforçada",
       "categoria": "maki",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/goduro-momtong-maki.webp"
     },
     {
       "id": 29,
@@ -332,7 +360,8 @@
       "traduccio": "defensa baixa reforçada",
       "categoria": "maki",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/goduro-are-maki.webp"
     },
     {
       "id": 30,
@@ -342,7 +371,8 @@
       "traduccio": "cop de puny al nivell mig amb la mà del costat de la cama avançada",
       "categoria": "gong-kiok",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/momtong-bande-jirugui.webp"
     },
     {
       "id": 31,
@@ -352,7 +382,8 @@
       "traduccio": "cop de puny al nivell mig amb la mà contrària a la cama avançada",
       "categoria": "gong-kiok",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 32,
@@ -362,7 +393,8 @@
       "traduccio": "cop de puny alt amb la mà del costat de la cama avançada",
       "categoria": "gong-kiok",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/olgul-bande-jirugui.webp"
     },
     {
       "id": 33,
@@ -372,7 +404,8 @@
       "traduccio": "doble cop de puny al nivell mig",
       "categoria": "gong-kiok",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 34,
@@ -382,7 +415,8 @@
       "traduccio": "cop de ganivet de mà cap a dins",
       "categoria": "gong-kiok",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 35,
@@ -392,7 +426,8 @@
       "traduccio": "punxada amb la punta dels dits, mà vertical",
       "categoria": "gong-kiok",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/pioson-kut-seuo-chirugui.webp"
     },
     {
       "id": 36,
@@ -402,7 +437,8 @@
       "traduccio": "cop endavant amb el revers del puny",
       "categoria": "gong-kiok",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/dung-chumok-ape-chigui.webp"
     },
     {
       "id": 37,
@@ -412,7 +448,8 @@
       "traduccio": "cop lateral de dalt a baix amb el puny de martell",
       "categoria": "gong-kiok",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/me-chumok-neryo-yop-chigui.webp"
     },
     {
       "id": 38,
@@ -422,7 +459,8 @@
       "traduccio": "cop de colze circular",
       "categoria": "gong-kiok",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/palkup-dollyo-chigui.webp"
     },
     {
       "id": 39,
@@ -432,7 +470,8 @@
       "traduccio": "doble cop de puny ascendent",
       "categoria": "gong-kiok",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/du-checho-jirugui.webp"
     },
     {
       "id": 40,
@@ -442,7 +481,8 @@
       "traduccio": "cop cap a fora amb el revers del puny",
       "categoria": "gong-kiok",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/dung-chumok-bakat-chigui.webp"
     },
     {
       "id": 41,
@@ -452,7 +492,8 @@
       "traduccio": "cop de puny lateral",
       "categoria": "gong-kiok",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/yop-jirugui.webp"
     },
     {
       "id": 42,
@@ -462,7 +503,8 @@
       "traduccio": "posició de preparació bàsica",
       "categoria": "pum",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/kibon-chumbi.webp"
     },
     {
       "id": 43,
@@ -472,7 +514,8 @@
       "traduccio": "cop al coll amb el ganivet de mà en posició d'oreneta",
       "categoria": "pum",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/chebipum-mok-chigui.webp"
     },
     {
       "id": 44,
@@ -482,7 +525,8 @@
       "traduccio": "cop de colze al palmell (diana) al nivell mig",
       "categoria": "pum",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/momtong-piochok-palkup-chigui.webp"
     },
     {
       "id": 45,
@@ -492,7 +536,8 @@
       "traduccio": "defensa alta cap a fora amb el ganivet d'una mà, girant el cos",
       "categoria": "pum",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/bituro-jansonnal-olgul-bakat-maki.webp"
     },
     {
       "id": 46,
@@ -502,7 +547,8 @@
       "traduccio": "preparació amb el puny cobert per l'altra mà",
       "categoria": "pum",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/bo-chumok-chumbi.webp"
     },
     {
       "id": 47,
@@ -512,7 +558,8 @@
       "traduccio": "defensa de tisora",
       "categoria": "pum",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/gawi-maki.webp"
     },
     {
       "id": 48,
@@ -522,7 +569,8 @@
       "traduccio": "cop de genoll ascendent estirant amb les mans",
       "categoria": "pum",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 49,
@@ -532,7 +580,8 @@
       "traduccio": "cop de peu al palmell (diana)",
       "categoria": "pum",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/piochok-chagui.webp"
     },
     {
       "id": 50,
@@ -542,7 +591,8 @@
       "traduccio": "defensa de muntanya d'un sol costat",
       "categoria": "pum",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/oe-santul-maki.webp"
     },
     {
       "id": 51,
@@ -552,7 +602,8 @@
       "traduccio": "cop de puny a la barbeta estirant amb l'altra mà",
       "categoria": "pum",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/dangkio-tok-jirugui.webp"
     },
     {
       "id": 52,
@@ -562,7 +613,8 @@
       "traduccio": "cop de peu frontal",
       "categoria": "bal-kisul",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/ap-chagui.webp"
     },
     {
       "id": 53,
@@ -572,7 +624,8 @@
       "traduccio": "cop de peu circular",
       "categoria": "bal-kisul",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/dollyo-chagui.webp"
     },
     {
       "id": 54,
@@ -582,7 +635,8 @@
       "traduccio": "cop de peu lateral",
       "categoria": "bal-kisul",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/yop-chagui.webp"
     },
     {
       "id": 55,
@@ -592,7 +646,8 @@
       "traduccio": "cop de peu enrere",
       "categoria": "bal-kisul",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 56,
@@ -602,7 +657,8 @@
       "traduccio": "cop de peu de ganxo",
       "categoria": "bal-kisul",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 57,
@@ -612,7 +668,8 @@
       "traduccio": "cop de peu de fuet",
       "categoria": "bal-kisul",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 58,
@@ -622,7 +679,8 @@
       "traduccio": "cop de peu de dalt a baix",
       "categoria": "bal-kisul",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 59,
@@ -632,7 +690,8 @@
       "traduccio": "cop de peu lateral girant",
       "categoria": "bal-kisul",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 60,
@@ -642,7 +701,8 @@
       "traduccio": "cop de peu enrere girant",
       "categoria": "bal-kisul",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 61,
@@ -652,7 +712,8 @@
       "traduccio": "cop de peu de ganxo girant",
       "categoria": "bal-kisul",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 62,
@@ -662,7 +723,8 @@
       "traduccio": "cop de peu de fuet girant",
       "categoria": "bal-kisul",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 63,
@@ -672,7 +734,8 @@
       "traduccio": "cop de peu frontal saltant",
       "categoria": "tuio",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/tuio-ap-chagui.webp"
     },
     {
       "id": 64,
@@ -682,7 +745,8 @@
       "traduccio": "cop de peu lateral saltant",
       "categoria": "tuio",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/tuio-yop-chagui.webp"
     },
     {
       "id": 65,
@@ -692,7 +756,8 @@
       "traduccio": "cop de peu enrere saltant",
       "categoria": "tuio",
       "grau": 6,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 66,
@@ -702,7 +767,8 @@
       "traduccio": "cop de peu circular saltant",
       "categoria": "tuio",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 67,
@@ -712,7 +778,8 @@
       "traduccio": "cop de peu enrere saltant i girant",
       "categoria": "tuio",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 68,
@@ -722,7 +789,8 @@
       "traduccio": "cop de peu lateral saltant i girant",
       "categoria": "tuio",
       "grau": 5,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 69,
@@ -732,7 +800,8 @@
       "traduccio": "posició amb les cames creuades per davant",
       "categoria": "sogui",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/ap-koa-sogui.webp"
     },
     {
       "id": 70,
@@ -742,7 +811,8 @@
       "traduccio": "defensa baixa amb el ganivet d'una mà",
       "categoria": "maki",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/jansonnal-are-maki.webp"
     },
     {
       "id": 71,
@@ -752,7 +822,8 @@
       "traduccio": "defensa al nivell mig doble obrint amb la cara interna dels avantbraços",
       "categoria": "maki",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 72,
@@ -762,7 +833,8 @@
       "traduccio": "defensa pressionant cap avall amb el palmell",
       "categoria": "maki",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 73,
@@ -772,7 +844,8 @@
       "traduccio": "cop de ganivet de mà cap a fora",
       "categoria": "gong-kiok",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/sonnal-bakat-chigui.webp"
     },
     {
       "id": 74,
@@ -782,7 +855,8 @@
       "traduccio": "cop de colze lateral",
       "categoria": "gong-kiok",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/palkup-yop-chigui.webp"
     },
     {
       "id": 75,
@@ -792,7 +866,8 @@
       "traduccio": "cop de ganivet de mà al coll",
       "categoria": "gong-kiok",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 76,
@@ -802,7 +877,8 @@
       "traduccio": "preparació empenyent una roca",
       "categoria": "pum",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/tong-milgui-chumbi.webp"
     },
     {
       "id": 77,
@@ -812,7 +888,8 @@
       "traduccio": "cop a la gola amb la mà en forma d'arc",
       "categoria": "pum",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/akumson-kalchebi.webp"
     },
     {
       "id": 78,
@@ -822,7 +899,8 @@
       "traduccio": "trencar el genoll",
       "categoria": "pum",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 79,
@@ -832,7 +910,8 @@
       "traduccio": "cop de puny al palmell (diana)",
       "categoria": "pum",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/piochok-jirugui.webp"
     },
     {
       "id": 80,
@@ -842,7 +921,8 @@
       "traduccio": "frontissa petita",
       "categoria": "pum",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 81,
@@ -852,7 +932,8 @@
       "traduccio": "punxada baixa amb la punta dels dits, palmell amunt, estirant",
       "categoria": "pum",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/dangkio-are-pionson-kut-checho-chirugui.webp"
     },
     {
       "id": 82,
@@ -862,7 +943,8 @@
       "traduccio": "cop baix al palmell (diana) amb el puny de martell",
       "categoria": "pum",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/me-chumok-are-piochok-chigui.webp"
     },
     {
       "id": 83,
@@ -872,7 +954,8 @@
       "traduccio": "cop de peu de ganxo saltant i girant",
       "categoria": "tuio",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 84,
@@ -882,7 +965,8 @@
       "traduccio": "cop de peu de fuet saltant i girant",
       "categoria": "tuio",
       "grau": 7,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 85,
@@ -892,7 +976,8 @@
       "traduccio": "pujada de cama estirada endavant",
       "categoria": "bal-kisul",
       "grau": 1,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 86,
@@ -902,7 +987,8 @@
       "traduccio": "balanceig de cama de dins cap a fora",
       "categoria": "bal-kisul",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 87,
@@ -912,7 +998,8 @@
       "traduccio": "balanceig de cama de fora cap a dins",
       "categoria": "bal-kisul",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 88,
@@ -922,7 +1009,8 @@
       "traduccio": "cop de peu empenyent cap a dins",
       "categoria": "bal-kisul",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 89,
@@ -932,7 +1020,8 @@
       "traduccio": "cop de peu de mitja lluna",
       "categoria": "bal-kisul",
       "grau": 2,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 90,
@@ -942,7 +1031,8 @@
       "traduccio": "cop de peu en torsió",
       "categoria": "bal-kisul",
       "grau": 3,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 91,
@@ -952,7 +1042,8 @@
       "traduccio": "cop endavant amb el revers del puny, reforçat",
       "categoria": "gong-kiok",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": "imatges/goduro-dung-chumok-ape-chigui.webp"
     },
     {
       "id": 92,
@@ -962,7 +1053,8 @@
       "traduccio": "defensa de tisora doble",
       "categoria": "pum",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     },
     {
       "id": 93,
@@ -972,7 +1064,8 @@
       "traduccio": "cop de peu de mitja lluna girant",
       "categoria": "bal-kisul",
       "grau": 4,
-      "video": ""
+      "video": "",
+      "imatge": ""
     }
   ],
   "poomsaes": [

@@ -38,4 +38,5 @@ Cada cop que canviïs `db.json`: `node generar.mjs` → commit → push. La web 
 - `hangul`: com s'escriu en coreà.
 - `fonetica`: romanització oficial coreana, que es mostra entre parèntesis.
 - `grau` (tècniques): primer cinturó on surt (1 Groc · 2 Taronja · 3 Verd · 4 Blau · 5 Vermell · 6 1r Dan · 7 2n Dan). Les tècniques de cada examen són la llista `tecniques` del cinturó.
+- `cinturo` (poomsaes): id del cinturó al qual pertany (1 Groc · 2 Taronja · 3 Verd · 4 Blau · 5 Vermell · 101 1r Dan · 102 2n Dan). Cada cinturó demana a `poomsaes` totes les poomsaes fins a la seva: si es canvia una `cinturo`, cal canviar també aquestes llistes.
 - `imatge` (tècniques): ruta relativa a `api/` (`imatges/ap-chagui.webp`), o buit si no en té. Només surt al detall. Les imatges es posen a mà a `api/imatges/` en WebP (600 px d'ample), amb el nom de la tècnica en minúscules i amb guions; `generar.mjs` no les esborra.

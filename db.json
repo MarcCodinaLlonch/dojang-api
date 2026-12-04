@@ -1075,6 +1075,7 @@
       "hangul": "태극 1장",
       "fonetica": "taegeuk il jang",
       "significat": "Keon · cel i llum",
+      "cinturo": 1,
       "video": "https://www.youtube.com/watch?v=WhkjRruCBTo"
     },
     {
@@ -1083,6 +1084,7 @@
       "hangul": "태극 2장",
       "fonetica": "taegeuk i jang",
       "significat": "Tae · alegria (llac)",
+      "cinturo": 2,
       "video": "https://www.youtube.com/watch?v=tGlrUplKHh8"
     },
     {
@@ -1091,6 +1093,7 @@
       "hangul": "태극 3장",
       "fonetica": "taegeuk sam jang",
       "significat": "Ri · foc i sol",
+      "cinturo": 2,
       "video": "https://www.youtube.com/watch?v=ksSqKt0UkWo"
     },
     {
@@ -1099,6 +1102,7 @@
       "hangul": "태극 4장",
       "fonetica": "taegeuk sa jang",
       "significat": "Jin · tro",
+      "cinturo": 3,
       "video": "https://www.youtube.com/watch?v=Lt917gacJho"
     },
     {
@@ -1107,6 +1111,7 @@
       "hangul": "태극 5장",
       "fonetica": "taegeuk o jang",
       "significat": "Seon · vent",
+      "cinturo": 3,
       "video": "https://www.youtube.com/watch?v=VdqNEAHWCBM"
     },
     {
@@ -1115,6 +1120,7 @@
       "hangul": "태극 6장",
       "fonetica": "taegeuk yuk jang",
       "significat": "Gam · aigua",
+      "cinturo": 4,
       "video": "https://www.youtube.com/watch?v=jcBwWo4wN7c"
     },
     {
@@ -1123,6 +1129,7 @@
       "hangul": "태극 7장",
       "fonetica": "taegeuk chil jang",
       "significat": "Gan · muntanya",
+      "cinturo": 5,
       "video": "https://www.youtube.com/watch?v=6FUM1p6qqhQ"
     },
     {
@@ -1131,6 +1138,7 @@
       "hangul": "태극 8장",
       "fonetica": "taegeuk pal jang",
       "significat": "Gon · terra",
+      "cinturo": 101,
       "video": "https://www.youtube.com/watch?v=Gr_Je2ZkgkI"
     },
     {
@@ -1139,6 +1147,7 @@
       "hangul": "고려",
       "fonetica": "goryeo",
       "significat": "Dinastia Koryo",
+      "cinturo": 102,
       "video": "https://www.youtube.com/watch?v=mGa60JDtWmg"
     }
   ],
@@ -1269,8 +1278,7 @@
         3,
         4,
         5,
-        6,
-        7
+        6
       ],
       "tecniques": [
         1,
@@ -1354,8 +1362,7 @@
         4,
         5,
         6,
-        7,
-        8
+        7
       ],
       "tecniques": [
         1,
